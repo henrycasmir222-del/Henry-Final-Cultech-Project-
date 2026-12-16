@@ -1,0 +1,4 @@
+[build]
+  # Plain static HTML/CSS site: no framework, package manager or build step.
+  publish = "final folder "
+  command = ""
